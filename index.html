@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ميكب | الجمال الأصيل</title>
+  <meta name="description" content="ميكب - وجهتك الأولى لمستحضرات التجميل الفاخرة. اكتشفي مجموعاتنا الحصرية من أحمر الشفاه، ظلال العيون، والعناية بالبشرة المصنوعة بأعلى معايير الجودة." />
+  <meta name="keywords" content="ميكب، مستحضرات تجميل، ماكياج، عناية بالبشرة، جمال، ريميل، احمر شفاه، ظلال عيون" />
+  <meta property="og:title" content="ميكب | الجمال الأصيل" />
+  <meta property="og:description" content="اكتشفي عالم الجمال مع ميكب - مستحضرات تجميل فاخرة بلمسة عربية أصيلة" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">ميكب</span>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">الرئيسية</a>
+        <a href="#about" class="nav-link">من نحن</a>
+        <a href="#products" class="nav-link">منتجاتنا</a>
+        <a href="#features" class="nav-link">مميزاتنا</a>
+        <a href="#testimonials" class="nav-link">آراء العملاء</a>
+        <a href="#contact" class="nav-link">تواصلي معنا</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-cart" id="cartBtn" aria-label="سلة التسوق">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="btn-primary-sm" onclick="scrollToSection('products')">تسوقي الآن</button>
+        <button class="hamburger" id="hamburger" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        ✨ الوصول الأول لمجموعة خريف 2026
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">اكتشفي</span>
+        <span class="title-line gradient-text">جمالك الحقيقي</span>
+        <span class="title-line">مع <em>ميكب</em></span>
+      </h1>
+      <p class="hero-desc">
+        مستحضرات تجميل فاخرة مصممة لتُبرز أناقتك الطبيعية.<br />
+        صُنعت بأجود المكونات لتمنحكِ ثقةً وتألقاً لا مثيل لهما.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="scrollToSection('products')">
+          تسوقي المجموعة
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-outline" onclick="scrollToSection('about')">
+          تعرفي علينا
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="500">0</span><span>+</span>
+          <span class="stat-label">منتج فاخر</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="120">0</span><span>k+</span>
+          <span class="stat-label">عميلة سعيدة</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span>+</span>
+          <span class="stat-label">سنة خبرة</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-glow"></div>
+      <img
+        src="hero_makeup_1786302022744.jpg"
+        alt="مجموعة مستحضرات تجميل ميكب الفاخرة"
+        class="hero-img"
+      />
+      <div class="hero-float-card card1">
+        <span class="float-icon">💄</span>
+        <div>
+          <p class="float-title">تشكيلة أحمر الشفاه</p>
+          <p class="float-sub">40+ لون مميز</p>
+        </div>
+      </div>
+      <div class="hero-float-card card2">
+        <span class="float-icon">⭐</span>
+        <div>
+          <p class="float-title">تقييم العملاء</p>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>اكتشفي المزيد</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ====== MARQUEE STRIP ====== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ احمر الشفاه الفاخر</span>
+      <span>✦ ظلال العيون</span>
+      <span>✦ كريم الأساس</span>
+      <span>✦ العناية بالبشرة</span>
+      <span>✦ بودرة الوجه</span>
+      <span>✦ الكونتور والهايلايتر</span>
+      <span>✦ عطور فاخرة</span>
+      <span>✦ العناية بالشعر</span>
+      <span>✦ احمر الشفاه الفاخر</span>
+      <span>✦ ظلال العيون</span>
+      <span>✦ كريم الأساس</span>
+      <span>✦ العناية بالبشرة</span>
+      <span>✦ بودرة الوجه</span>
+      <span>✦ الكونتور والهايلايتر</span>
+      <span>✦ عطور فاخرة</span>
+      <span>✦ العناية بالشعر</span>
+    </div>
+  </div>
+
+  <!-- ====== ABOUT SECTION ====== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-image-col">
+        <div class="about-img-wrap">
+          <img src="about_model_1786302079986.jpg" alt="جمال طبيعي مع ميكب" class="about-img" />
+          <div class="about-img-badge">
+            <span class="badge-year">2009</span>
+            <span class="badge-label">تأسست عام</span>
+          </div>
+          <div class="about-img-stat">
+            <span class="stat-big">15+</span>
+            <span class="stat-sm">سنوات من الإبداع</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content-col">
+        <div class="section-tag">✦ من نحن</div>
+        <h2 class="section-title">قصتنا تبدأ<br /><span class="gradient-text">من شغف الجمال</span></h2>
+        <p class="about-text">
+          تأسست <strong>ميكب</strong> عام 2009 على يد مجموعة من خبراء التجميل الشغوفين بالفن والجمال. منذ اليوم الأول، كان هدفنا واحداً: تمكين كل امرأة من التعبير عن جمالها الفريد بثقة وأناقة.
+        </p>
+        <p class="about-text">
+          نؤمن بأن الجمال ليس قناعاً تضعينه، بل هو استعراض لحقيقتك الداخلية المشرقة. لهذا نصمم منتجاتنا لتُعزز ملامحك الطبيعية وتمنحك إشراقة تدوم طوال اليوم.
+        </p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">🌿</div>
+            <div>
+              <h4>مكونات طبيعية</h4>
+              <p>نستخدم أفضل المكونات الطبيعية والعضوية</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🌍</div>
+            <div>
+              <h4>صديقة للبيئة</h4>
+              <p>عبوات قابلة للتدوير ومسؤولية بيئية</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🔬</div>
+            <div>
+              <h4>مختبرة طبياً</h4>
+              <p>جميع منتجاتنا مختبرة ومعتمدة طبياً</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">💎</div>
+            <div>
+              <h4>جودة فاخرة</h4>
+              <p>معايير جودة عالمية لا تقبل المساومة</p>
+            </div>
+          </div>
+        </div>
+        <button class="btn-primary" onclick="scrollToSection('products')">
+          اكتشفي منتجاتنا
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRODUCTS SECTION ====== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ منتجاتنا</div>
+        <h2 class="section-title">مجموعاتنا <span class="gradient-text">الحصرية</span></h2>
+        <p class="section-sub">اكتشفي أرقى مستحضرات التجميل المصممة خصيصاً لتناسب كل نوع بشرة</p>
+      </div>
+
+      <div class="product-filters">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="lips">الشفاه</button>
+        <button class="filter-btn" data-filter="eyes">العيون</button>
+        <button class="filter-btn" data-filter="face">الوجه</button>
+        <button class="filter-btn" data-filter="skin">العناية</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="lips">
+          <div class="product-img-wrap">
+            <img src="lipstick_collection_1786302033851.jpg" alt="تشكيلة أحمر الشفاه الفاخر" class="product-img" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="تشكيلة أحمر الشفاه" data-price="89">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+            <span class="product-badge">الأكثر مبيعاً</span>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">أحمر الشفاه</div>
+            <h3 class="product-name">تشكيلة أحمر الشفاه الفاخر</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(2.4k تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">89 ر.س</span>
+              <span class="product-old-price">120 ر.س</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot" style="background:#c0392b" title="كلاسيك ريد"></span>
+              <span class="color-dot" style="background:#e91e8c" title="فوشيا"></span>
+              <span class="color-dot" style="background:#8e44ad" title="بلام"></span>
+              <span class="color-dot" style="background:#e67e22" title="كورال"></span>
+              <span class="color-dot" style="background:#e8a598" title="نود"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="eyes">
+          <div class="product-img-wrap">
+            <img src="eyeshadow_palette_1786302047835.jpg" alt="لوح ظلال العيون" class="product-img" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="لوح ظلال العيون الفاخر" data-price="149">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+            <span class="product-badge new-badge">جديد</span>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">ظلال العيون</div>
+            <h3 class="product-name">لوح ظلال العيون الفاخر</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(1.8k تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">149 ر.س</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot" style="background:#d4a76a" title="نود بالييت"></span>
+              <span class="color-dot" style="background:#c0392b" title="رد بالييت"></span>
+              <span class="color-dot" style="background:#1a1a2e" title="سموكي بالييت"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="face">
+          <div class="product-img-wrap">
+            <img src="foundation_skincare_1786302060520.jpg" alt="كريم أساس سيروم" class="product-img" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="كريم الأساس السيروم" data-price="199">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">كريم الأساس</div>
+            <h3 class="product-name">كريم الأساس السيروم</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(3.2k تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">199 ر.س</span>
+              <span class="product-old-price">249 ر.س</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="skin">
+          <div class="product-img-wrap">
+            <img src="hero_makeup_1786302022744.jpg" alt="روتين العناية بالبشرة" class="product-img product-img-crop" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="روتين العناية الكامل" data-price="350">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+            <span class="product-badge promo-badge">عرض خاص</span>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">العناية بالبشرة</div>
+            <h3 class="product-name">روتين العناية الكامل</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(987 تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">350 ر.س</span>
+              <span class="product-old-price">499 ر.س</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="lips">
+          <div class="product-img-wrap">
+            <img src="lipstick_collection_1786302033851.jpg" alt="بلسم الشفاه الملون" class="product-img" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="بلسم الشفاه الملون" data-price="45">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">بلسم الشفاه</div>
+            <h3 class="product-name">بلسم الشفاه الملون</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(645 تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">45 ر.س</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="eyes">
+          <div class="product-img-wrap">
+            <img src="eyeshadow_palette_1786302047835.jpg" alt="كحل العيون الفاخر" class="product-img" />
+            <div class="product-overlay">
+              <button class="btn-add-cart" data-name="كحل العيون الفاخر" data-price="65">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                أضيفي للسلة
+              </button>
+              <button class="btn-wishlist" aria-label="أضيفي للمفضلة">♡</button>
+            </div>
+            <span class="product-badge">الأكثر مبيعاً</span>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">كحل العيون</div>
+            <h3 class="product-name">كحل العيون الفاخر</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(1.1k تقييم)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">65 ر.س</span>
+              <span class="product-old-price">85 ر.س</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-cta">
+        <button class="btn-outline-lg">عرض جميع المنتجات</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES SECTION ====== -->
+  <section class="features" id="features">
+    <div class="features-bg-decor"></div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag light-tag">✦ لماذا ميكب</div>
+        <h2 class="section-title white-text">ما يجعلنا <span class="gold-text">مختلفين</span></h2>
+        <p class="section-sub light-sub">نقدم تجربة تجميل متكاملة تجمع بين الجودة والأمان والأناقة</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🌿</span>
+          </div>
+          <h3>مكونات 100% طبيعية</h3>
+          <p>جميع منتجاتنا مصنوعة من مكونات طبيعية ونباتية مختارة بعناية فائقة</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🚫</span>
+          </div>
+          <h3>خالية من المواد الضارة</h3>
+          <p>لا بارابين، لا كبريتات، لا ملونات صناعية - نقاء تام لبشرتك</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">💊</span>
+          </div>
+          <h3>مختبرة طبياً</h3>
+          <p>كل منتج يمر بعشرات الاختبارات الطبية والجلدية قبل وصوله إليك</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">♻️</span>
+          </div>
+          <h3>تعبئة صديقة للبيئة</h3>
+          <p>عبوات قابلة للتدوير وإعادة الاستخدام للحفاظ على كوكبنا الجميل</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🎁</span>
+          </div>
+          <h3>شحن مجاني</h3>
+          <p>شحن مجاني لجميع الطلبات التي تتجاوز 150 ريال في أنحاء المملكة</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">↩️</span>
+          </div>
+          <h3>إرجاع مجاني</h3>
+          <p>ضمان استرداد كامل خلال 30 يوماً إذا لم تكوني راضية تماماً</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROMO BANNER ====== -->
+  <section class="promo-banner">
+    <div class="promo-bg-anim"></div>
+    <div class="container">
+      <div class="promo-content">
+        <div class="promo-text-col">
+          <span class="promo-tag">🔥 عرض محدود المدة</span>
+          <h2>احصلي على <span class="gold-text">خصم 30%</span></h2>
+          <p>على جميع منتجات مجموعة الصيف 2026</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown-item">
+              <span class="countdown-num" id="cdDays">00</span>
+              <span class="countdown-label">يوم</span>
+            </div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cdHours">00</span>
+              <span class="countdown-label">ساعة</span>
+            </div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cdMins">00</span>
+              <span class="countdown-label">دقيقة</span>
+            </div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cdSecs">00</span>
+              <span class="countdown-label">ثانية</span>
+            </div>
+          </div>
+          <button class="btn-gold" onclick="scrollToSection('products')">احصلي على الخصم الآن</button>
+        </div>
+        <div class="promo-img-col">
+          <img src="lipstick_collection_1786302033851.jpg" alt="عرض أحمر الشفاه" class="promo-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS SECTION ====== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ آراء عميلاتنا</div>
+        <h2 class="section-title">ماذا يقلن عن <span class="gradient-text">ميكب</span></h2>
+        <p class="section-sub">أكثر من 120,000 عميلة سعيدة حول العالم العربي</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonial-card active-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"أحمر الشفاه من ميكب غيّر حياتي! الثبات لا يصدّق، يدوم من الصباح حتى المساء دون أن يتحرك. أصبح الجزء الأساسي في حقيبتي."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">س</div>
+            <div>
+              <div class="author-name">سارة المطيري</div>
+              <div class="author-loc">الرياض، المملكة العربية السعودية</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"لوح ظلال العيون أروع ما جربته! الألوان نابضة، التطبيق سهل، والنتيجة احترافية تماماً. أنصح به لكل مهتمة بالميكاب."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ن</div>
+            <div>
+              <div class="author-name">نورة العتيبي</div>
+              <div class="author-loc">جدة، المملكة العربية السعودية</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"بشرتي حساسة جداً وكانت لا تتحمل أي منتج، لكن كريم أساس ميكب ناعم جداً ومريح على البشرة. أخيراً وجدت ما أبحث عنه!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ف</div>
+            <div>
+              <div class="author-name">فاطمة الزهراني</div>
+              <div class="author-loc">الدمام، المملكة العربية السعودية</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"تعاملت مع ميكب أول مرة العام الماضي وأصبحت عميلة دائمة. جودة المنتجات فوق الوصف والتوصيل سريع جداً. شكراً ميكب!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">م</div>
+            <div>
+              <div class="author-name">منال القحطاني</div>
+              <div class="author-loc">مكة المكرمة، المملكة العربية السعودية</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" data-index="0" aria-label="الشهادة الأولى"></button>
+        <button class="dot" data-index="1" aria-label="الشهادة الثانية"></button>
+        <button class="dot" data-index="2" aria-label="الشهادة الثالثة"></button>
+        <button class="dot" data-index="3" aria-label="الشهادة الرابعة"></button>
+      </div>
+      <div class="slider-nav">
+        <button class="slider-btn prev-btn" id="prevBtn" aria-label="السابق">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="slider-btn next-btn" id="nextBtn" aria-label="التالي">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BRANDS / TRUST SECTION ====== -->
+  <section class="trust-section">
+    <div class="container">
+      <p class="trust-label">حاصلون على اعتماد واعتراف من:</p>
+      <div class="trust-logos">
+        <div class="trust-logo-item">🏆 جائزة الجمال العربي 2024</div>
+        <div class="trust-logo-item">✅ معتمد من هيئة الغذاء والدواء</div>
+        <div class="trust-logo-item">🌿 شهادة المنتجات العضوية</div>
+        <div class="trust-logo-item">💎 جائزة أفضل علامة تجارية 2025</div>
+        <div class="trust-logo-item">🔬 ISO 9001:2015 معتمد</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER SECTION ====== -->
+  <section class="newsletter">
+    <div class="newsletter-bg"></div>
+    <div class="container">
+      <div class="newsletter-content">
+        <span class="newsletter-icon">💌</span>
+        <h2>كوني أول من يعلم!</h2>
+        <p>اشتركي في قائمتنا البريدية واحصلي على خصم 15% على أول طلب لك</p>
+        <form class="newsletter-form" id="newsletterForm" onsubmit="return handleNewsletter(event)">
+          <div class="newsletter-input-wrap">
+            <input type="email" id="emailInput" placeholder="أدخلي بريدك الإلكتروني..." required />
+            <button type="submit" class="btn-primary">اشتركي الآن</button>
+          </div>
+          <p class="newsletter-note">لن نرسل لك رسائل مزعجة. يمكنك إلغاء الاشتراك في أي وقت.</p>
+        </form>
+        <div class="newsletter-success" id="newsletterSuccess" style="display:none">
+          <span>✅</span> تم الاشتراك بنجاح! كودك: <strong>MIKB15</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT SECTION ====== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ تواصلي معنا</div>
+        <h2 class="section-title">نحن <span class="gradient-text">هنا لكِ</span></h2>
+        <p class="section-sub">فريق خدمة العملاء متاح 7 أيام في الأسبوع للإجابة على جميع استفساراتك</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-col">
+          <div class="contact-info-card">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>عنواننا</h4>
+                <p>طريق الملك عبدالله، حي النزهة<br />الرياض 11564، المملكة العربية السعودية</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>هاتف</h4>
+                <p>920-000-0000+</p>
+                <p>السبت - الخميس: 9 صباحاً - 9 مساءً</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>البريد الإلكتروني</h4>
+                <p>info@mikb.com</p>
+                <p>support@mikb.com</p>
+              </div>
+            </div>
+            <div class="contact-social">
+              <h4>تابعينا على</h4>
+              <div class="social-links">
+                <a href="#" class="social-link" aria-label="إنستغرام">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="تويتر">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="يوتيوب">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="سناب شات">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.5 2 6 4.5 6 8v1c-.8.3-2 .6-2 1.5 0 .6.5 1 1 1.2-.2.4-.5.8-1 1.3-.6.6-.5 1.5.3 2 .4.3 1.1.5 2.3.7.3.7.8 2.3 2.4 2.3.5 0 1-.1 1.5-.3.3-.1.6-.2.5.2v.1c0 .6.5 1 1 1s1-.4 1-1v-.1c-.1-.4.2-.3.5-.2.5.2 1 .3 1.5.3 1.6 0 2.1-1.6 2.4-2.3 1.2-.2 1.9-.4 2.3-.7.8-.5.9-1.4.3-2-.5-.5-.8-.9-1-1.3.5-.2 1-.6 1-1.2 0-.9-1.2-1.2-2-1.5V8c0-3.5-2.5-6-6-6z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="تيك توك">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-col">
+          <form class="contact-form" id="contactForm" onsubmit="return handleContact(event)">
+            <h3>أرسلي رسالتك</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">الاسم الكامل</label>
+                <input type="text" id="contactName" placeholder="اسمك الكريم" required />
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">رقم الهاتف</label>
+                <input type="tel" id="contactPhone" placeholder="+966 5x xxx xxxx" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">البريد الإلكتروني</label>
+              <input type="email" id="contactEmail" placeholder="example@mail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">الموضوع</label>
+              <select id="contactSubject">
+                <option value="">اختاري الموضوع</option>
+                <option value="order">استفسار عن طلب</option>
+                <option value="product">استفسار عن منتج</option>
+                <option value="return">طلب إرجاع</option>
+                <option value="collab">تعاون وشراكة</option>
+                <option value="other">أخرى</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMsg">رسالتك</label>
+              <textarea id="contactMsg" rows="5" placeholder="اكتبي رسالتك هنا..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="submitBtn">
+              إرسال الرسالة
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess" style="display:none">
+              ✅ تم إرسال رسالتك بنجاح! سنتواصل معك خلال 24 ساعة.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <div class="footer-logo">
+              <span class="logo-icon">✦</span>
+              <span class="logo-text">ميكب</span>
+            </div>
+            <p class="footer-tagline">نحن لا نبيع منتجات فحسب، نبيع ثقةً وأناقةً وإحساساً بالجمال.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="إنستغرام" class="footer-social-link">📸</a>
+              <a href="#" aria-label="تويتر" class="footer-social-link">🐦</a>
+              <a href="#" aria-label="يوتيوب" class="footer-social-link">▶️</a>
+              <a href="#" aria-label="سناب شات" class="footer-social-link">👻</a>
+              <a href="#" aria-label="تيك توك" class="footer-social-link">🎵</a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li><a href="#hero">الرئيسية</a></li>
+              <li><a href="#about">من نحن</a></li>
+              <li><a href="#products">منتجاتنا</a></li>
+              <li><a href="#features">مميزاتنا</a></li>
+              <li><a href="#testimonials">آراء العملاء</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>خدمة العملاء</h4>
+            <ul>
+              <li><a href="#contact">تواصلي معنا</a></li>
+              <li><a href="#">الشحن والتوصيل</a></li>
+              <li><a href="#">سياسة الإرجاع</a></li>
+              <li><a href="#">الأسئلة الشائعة</a></li>
+              <li><a href="#">تتبع طلبك</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>معلومات قانونية</h4>
+            <ul>
+              <li><a href="#">سياسة الخصوصية</a></li>
+              <li><a href="#">شروط الاستخدام</a></li>
+              <li><a href="#">سياسة ملفات تعريف الارتباط</a></li>
+              <li><a href="#">حقوق الملكية الفكرية</a></li>
+            </ul>
+          </div>
+          <div class="footer-app-col">
+            <h4>حملي تطبيقنا</h4>
+            <p>تسوق أسهل وأسرع من هاتفك</p>
+            <div class="app-btns">
+              <a href="#" class="app-btn">
+                🍎 App Store
+              </a>
+              <a href="#" class="app-btn">
+                🤖 Google Play
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 ميكب. جميع الحقوق محفوظة. صُنع بـ ❤️ في المملكة العربية السعودية</p>
+        <div class="payment-icons">
+          <span>💳 Visa</span>
+          <span>💳 Mastercard</span>
+          <span>📱 مدى</span>
+          <span>💰 Apple Pay</span>
+          <span>💳 STC Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== CART SIDEBAR ====== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>🛍️ سلة التسوق</h3>
+      <button class="cart-close" id="cartClose" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <span>🛍️</span>
+        <p>سلتك فارغة</p>
+        <button class="btn-primary-sm" onclick="closeCart(); scrollToSection('products')">تسوقي الآن</button>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>الإجمالي:</span>
+        <span class="cart-total-price" id="cartTotalPrice">0 ر.س</span>
+      </div>
+      <button class="btn-primary full-width">إتمام الشراء</button>
+    </div>
+  </aside>
+
+  <!-- ====== BACK TO TOP ====== -->
+  <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
